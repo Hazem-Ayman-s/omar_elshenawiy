@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>عمر الشناوي - مصور فوتوغرافي</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Cairo:wght@400;600;700&family=Tajawal:wght@500&family=Poppins:wght@400;600;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body dir="rtl">
+    <!-- Navigation -->
+    <nav>
+        <div class="nav-container">
+            <div class="logo" data-en="Omar Elshanawi" data-ar="عمر الشناوي">عمر الشناوي</div>
+            <ul class="nav-links">
+                <li><a href="#home" data-en="Home" data-ar="الرئيسية">الرئيسية</a></li>
+                <li><a href="#about" data-en="About" data-ar="من أنا">من أنا</a></li>
+                <li><a href="#portfolio" data-en="Portfolio" data-ar="أعمالي">أعمالي</a></li>
+                <li><a href="#services" data-en="Services" data-ar="الخدمات">الخدمات</a></li>
+                <li><a href="#testimonials" data-en="Testimonials" data-ar="الآراء">الآراء</a></li>
+                <li><a href="#contact" data-en="Contact" data-ar="تواصل">تواصل</a></li>
+            </ul>
+            <div class="nav-controls">
+                <button class="control-btn" id="langBtn">EN</button>
+                <button class="control-btn" id="darkModeBtn">
+                    <i class="fas fa-moon"></i>
+                </button>
+                <div class="burger-menu" id="burgerMenu">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-content">
+            <h1 data-en="I'm Omar Elshanawi" data-ar="أنا عمر الشناوي">أنا عمر الشناوي</h1>
+            <p data-en="Capturing moments before they disappear" data-ar="ألتقط اللحظات قبل أن تختفي">ألتقط اللحظات قبل
+                أن تختفي</p>
+            <a href="#portfolio" class="cta-btn" data-en="View My Work" data-ar="شاهد أعمالي">شاهد أعمالي</a>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about">
+        <h2 class="section-title" data-en="About Me" data-ar="من أنا">من أنا</h2>
+        <div class="about-content">
+            <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=800" alt="Omar Elshanawi"
+                class="about-image">
+            <div class="about-text">
+                <p data-en="I started my photography journey over 7 years ago, believing that every photo can tell a story. I specialize in portrait and fashion photography, working between Cairo and Dubai."
+                    data-ar="بدأت رحلتي في التصوير منذ أكثر من 7 سنوات، أؤمن أن كل صورة قادرة على رواية قصة. تخصصي تصوير البورتريه والأزياء، وأعمل بين القاهرة ودبي.">
+                    بدأت رحلتي في التصوير منذ أكثر من 7 سنوات، أؤمن أن كل صورة قادرة على رواية قصة. تخصصي تصوير
+                    البورتريه والأزياء، وأعمل بين القاهرة ودبي.</p>
+                <p data-en="I always strive to capture the true beauty in every moment, transforming ideas into timeless images that express feelings and memories."
+                    data-ar="أسعى دائماً لالتقاط الجمال الحقيقي في كل لحظة، وأحول الأفكار إلى صور خالدة تعبر عن المشاعر والذكريات.">
+                    أسعى دائماً لالتقاط الجمال الحقيقي في كل لحظة، وأحول الأفكار إلى صور خالدة تعبر عن المشاعر
+                    والذكريات.</p>
+                <a href="#" class="download-btn" data-en="Download CV" data-ar="تحميل السيرة الذاتية">
+                    <i class="fas fa-download"></i> <span data-en="Download CV" data-ar="تحميل السيرة الذاتية">تحميل
+                        السيرة الذاتية</span>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Portfolio Section -->
+    <section id="portfolio">
+        <h2 class="section-title" data-en="My Portfolio" data-ar="أعمالي">أعمالي</h2>
+        <div class="filter-buttons">
+            <button class="filter-btn active" data-filter="all" data-en="All" data-ar="الكل">الكل</button>
+            <button class="filter-btn" data-filter="portrait" data-en="Portrait" data-ar="بورتريه">بورتريه</button>
+            <button class="filter-btn" data-filter="fashion" data-en="Fashion" data-ar="أزياء">أزياء</button>
+            <button class="filter-btn" data-filter="travel" data-en="Travel" data-ar="رحلات">رحلات</button>
+            <button class="filter-btn" data-filter="product" data-en="Products" data-ar="منتجات">منتجات</button>
+        </div>
+        <div class="portfolio-grid">
+            <div class="portfolio-item" data-category="portrait">
+                <img src="https://images.unsplash.com/photo-1531746020798-e6953c6e8e04?w=800" alt="Portrait">
+                <div class="portfolio-overlay">
+                    <h3 data-en="Portrait Session" data-ar="جلسة بورتريه">جلسة بورتريه</h3>
+                </div>
+            </div>
+            <div class="portfolio-item" data-category="fashion">
+                <img src="https://images.unsplash.com/photo-1529139574466-a303027c1d8b?w=800" alt="Fashion">
+                <div class="portfolio-overlay">
+                    <h3 data-en="Fashion Photography" data-ar="تصوير أزياء">تصوير أزياء</h3>
+                </div>
+            </div>
+            <div class="portfolio-item" data-category="travel">
+                <img src="https://images.unsplash.com/photo-1488646953014-85cb44e25828?w=800" alt="Travel">
+                <div class="portfolio-overlay">
+                    <h3 data-en="Travel Photography" data-ar="تصوير رحلات">تصوير رحلات</h3>
+                </div>
+            </div>
+            <div class="portfolio-item" data-category="product">
+                <img src="https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=800" alt="Product">
+                <div class="portfolio-overlay">
+                    <h3 data-en="Product Photography" data-ar="تصوير منتجات">تصوير منتجات</h3>
+                </div>
+            </div>
+            <div class="portfolio-item" data-category="portrait">
+                <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=800" alt="Portrait">
+                <div class="portfolio-overlay">
+                    <h3 data-en="Portrait Session" data-ar="جلسة بورتريه">جلسة بورتريه</h3>
+                </div>
+            </div>
+            <div class="portfolio-item" data-category="fashion">
+                <img src="https://images.unsplash.com/photo-1483985988355-763728e1935b?w=800" alt="Fashion">
+                <div class="portfolio-overlay">
+                    <h3 data-en="Fashion Photography" data-ar="تصوير أزياء">تصوير أزياء</h3>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services">
+        <h2 class="section-title" data-en="Services" data-ar="الخدمات">الخدمات</h2>
+        <div class="services-grid">
+            <div class="service-card">
+                <div class="service-icon">
+                    <i class="fas fa-user"></i>
+                </div>
+                <h3 data-en="Personal Photoshoots" data-ar="جلسات تصوير شخصية">جلسات تصوير شخصية</h3>
+                <p data-en="Professional photoshoots that highlight your unique personality and capture your true essence in an artistic way."
+                    data-ar="جلسات تصوير احترافية تبرز شخصيتك الفريدة وتلتقط جوهرك الحقيقي بطريقة فنية مميزة.">جلسات
+                    تصوير احترافية تبرز شخصيتك الفريدة وتلتقط جوهرك الحقيقي بطريقة فنية مميزة.</p>
+            </div>
+            <div class="service-card">
+                <div class="service-icon">
+                    <i class="fas fa-box"></i>
+                </div>
+                <h3 data-en="Commercial Product Photography" data-ar="تصوير منتجات تجارية">تصوير منتجات تجارية</h3>
+                <p data-en="High-quality product photography that highlights your products' details and helps strengthen your brand."
+                    data-ar="تصوير منتجات عالي الجودة يبرز تفاصيل منتجاتك ويساعد في تعزيز علامتك التجارية.">تصوير منتجات
+                    عالي الجودة يبرز تفاصيل منتجاتك ويساعد في تعزيز علامتك التجارية.</p>
+            </div>
+            <div class="service-card">
+                <div class="service-icon">
+                    <i class="fas fa-calendar-alt"></i>
+                </div>
+                <h3 data-en="Event Photography" data-ar="تصوير فعاليات">تصوير فعاليات</h3>
+                <p data-en="Professional documentation of your events and special occasions in an artistic style that immortalizes memorable moments."
+                    data-ar="توثيق احترافي لفعالياتك ومناسباتك الخاصة بأسلوب فني يخلد اللحظات المميزة.">توثيق احترافي
+                    لفعالياتك ومناسباتك الخاصة بأسلوب فني يخلد اللحظات المميزة.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section id="testimonials">
+        <h2 class="section-title" data-en="Testimonials" data-ar="آراء العملاء">آراء العملاء</h2>
+        <div class="testimonials-slider">
+            <div class="testimonial active">
+                <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=200" alt="Client"
+                    class="testimonial-img">
+                <p data-en="His work is very professional, and the photos always have a special spirit. Omar is a photographer who understands exactly what I want."
+                    data-ar="شغله احترافي جداً، والصور دايماً فيها روح خاصة. عمر مصور يفهم بالضبط اللي أنا عايزاه.">شغله
+                    احترافي جداً، والصور دايماً فيها روح خاصة. عمر مصور يفهم بالضبط اللي أنا عايزاه.</p>
+                <h4 data-en="Marwa Hatem" data-ar="مروة حاتم">مروة حاتم</h4>
+            </div>
+            <div class="testimonial">
+                <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=200" alt="Client"
+                    class="testimonial-img">
+                <p data-en="I worked with him on photographing my products and the result was more than amazing. Thank you Omar for the creativity!"
+                    data-ar="تعاملت معاه في تصوير منتجاتي وكانت النتيجة أكثر من رائعة. شكراً عمر على الإبداع!">تعاملت
+                    معاه في تصوير منتجاتي وكانت النتيجة أكثر من رائعة. شكراً عمر على الإبداع!</p>
+                <h4 data-en="Ahmed Elsayed" data-ar="أحمد السيد">أحمد السيد</h4>
+            </div>
+            <div class="testimonial">
+                <img src="https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=200" alt="Client"
+                    class="testimonial-img">
+                <p data-en="Professional photographer with refined taste in choosing angles and lighting. I recommend everyone to work with him."
+                    data-ar="مصور محترف وذوق راقي في اختيار الزوايا والإضاءة. أنصح الجميع بالتعامل معاه.">مصور محترف
+                    وذوق راقي في اختيار الزوايا والإضاءة. أنصح الجميع بالتعامل معاه.</p>
+                <h4 data-en="Laila Mahmoud" data-ar="ليلى محمود">ليلى محمود</h4>
+            </div>
+        </div>
+        <div class="slider-dots">
+            <span class="dot active" data-slide="0"></span>
+            <span class="dot" data-slide="1"></span>
+            <span class="dot" data-slide="2"></span>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact">
+        <h2 class="section-title" data-en="Contact Me" data-ar="تواصل معي">تواصل معي</h2>
+        <div class="contact-content">
+            <form class="contact-form" id="contactForm">
+                <div class="form-group">
+                    <input type="text" placeholder="الاسم" data-placeholder-en="Name" data-placeholder-ar="الاسم"
+                        required>
+                </div>
+                <div class="form-group">
+                    <input type="email" placeholder="البريد الإلكتروني" data-placeholder-en="Email"
+                        data-placeholder-ar="البريد الإلكتروني" required>
+                </div>
+                <div class="form-group">
+                    <textarea placeholder="رسالتك" data-placeholder-en="Your Message" data-placeholder-ar="رسالتك"
+                        required></textarea>
+                </div>
+                <button type="submit" class="submit-btn" data-en="Send Message" data-ar="إرسال الرسالة">إرسال
+                    الرسالة</button>
+            </form>
+            <div class="social-links">
+                <a href="https://instagram.com" class="social-link" target="_blank">
+                    <i class="fab fa-instagram"></i>
+                    <span>Instagram</span>
+                </a>
+                <a href="https://wa.me" class="social-link" target="_blank">
+                    <i class="fab fa-whatsapp"></i>
+                    <span>WhatsApp</span>
+                </a>
+                <a href="mailto:omar@example.com" class="social-link">
+                    <i class="fas fa-envelope"></i>
+                    <span>Email</span>
+                </a>
+                <a href="https://behance.net" class="social-link" target="_blank">
+                    <i class="fab fa-behance"></i>
+                    <span>Behance</span>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p data-en="© 2025 Omar Elshanawi - All Rights Reserved" data-ar="© 2025 عمر الشناوي - جميع الحقوق محفوظة">©
+            2025 عمر الشناوي - جميع الحقوق محفوظة</p>
+    </footer>
+
+    <!-- Back to Top Button -->
+    <button class="back-to-top" id="backToTop">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <!-- Lightbox -->
+    <div class="lightbox" id="lightbox">
+        <button class="lightbox-close" id="closeLightbox">
+            <i class="fas fa-times"></i>
+        </button>
+        <img src="" alt="Portfolio Image" id="lightboxImg">
+    </div>
+<script src="app.js"></script>
+</body>
+
+</html>
